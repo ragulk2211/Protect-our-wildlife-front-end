@@ -1,0 +1,223 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+
+
+
+}
+
+body {
+
+    header {
+       
+        
+       
+        
+        
+        
+        section#iht {
+            
+           
+            
+            display: flex;
+            div.icon{
+                 padding-top: 4px;
+                 padding-left:3px ;
+            }
+            div.head {
+                display: flex;
+                padding-top: 4px;
+                padding-left: 7px;
+               
+                padding-right: 252px;
+                 padding-top: 7px;
+                
+
+            }
+            div.light {
+                padding-right: 20px;
+                 padding-top: 7px;
+            }
+
+
+            div.red {
+                background-color: red;
+                padding-left: 15px;
+                padding-right: 15px;
+                padding-top: 7px;
+                height: 30px;
+                
+                
+                
+            }
+
+            div.orenge {
+                background-color: orange;
+                padding-left: 15px;
+                padding-right: 15px;
+                 padding-top: 7px;
+                
+                
+            }
+
+
+
+            div.black {
+                background-color: gray;
+                padding-left: 15px;
+                padding-right: 15px;
+                 padding-top: 7px;
+                
+            }
+
+        }
+
+  
+    }
+
+}
+main{
+    section#chita{
+        div.image{
+            
+            margin: px 0px 0px 0px;
+            height: 658px;
+            width: 658px;
+            background-image: url(/static/image/chita.jpg);
+            background-repeat: no-repeat;
+            background-size: contain;
+
+        }
+
+       
+
+
+        
+            
+           
+        div.wild{
+            
+            padding-left: 40px;
+            padding-top: 40px;
+
+            
+        }
+        span.color-1{
+            color: orangered;
+            
+            
+        }
+        div.para{
+            padding-left: 45px;
+            padding-top: 20px;
+        }
+
+        div.get{
+            div.box1{
+                display: inline-flex;
+            background-color: black;
+            color: white;
+            padding: 10px 50px 10px 50px;
+            margin-left: 100px;
+            margin-top: 165px;
+
+            }
+  }
+  section#list{
+    div.end{
+        display: flex;
+        justify-content: space-between;
+        padding-left: 100px;
+        padding-right: 100px;
+        padding-top: 50px;
+        font-size: 20px;
+    }
+    span.first{
+        color: orangered;
+    
+    }
+    span.second{
+        color: orangered;
+    }
+    span.thried{
+        color: orangered;
+    }
+    span.forth{
+        color: orangered;
+    }
+    
+
+
+
+
+    }
+    div.grid{ 
+        display: flex;
+        div.grid1{
+            div.about{
+                padding-left: 30px;
+            padding-top: 20px;
+            color: white;
+            background-color: black;
+            width: 265px;
+            height: 132px;
+            font-size: 10px;
+            div.more{
+               border: 1.5px solid white;
+               width: 90px;
+               height:22px ;
+                padding-left: 22px; 
+                padding-top: 4px;
+            }
+                
+            }
+        }
+
+
+
+    }
+    
+
+    div.grid2{
+        
+         margin: px 0px 0px 0px;
+            height: 130px;
+            width:130px;
+            background-image: url(/static/image/tiger.jpg);
+            background-repeat: no-repeat;
+            background-size: contain;
+
+        
+
+    }
+    div.grid3{
+       
+                padding-left: 30px;
+            padding-top: 20px;
+            color: white;
+            background-color: skyblue;
+            width: 265px;
+            height: 132px;
+            font-size: 10px;
+
+            div.learn{
+                border: 1.5px solid white;
+                width: 90px;
+                height: 22px;
+                padding-left: 22px; 
+                padding-top: 4px;
+        
+                
+                
+            }
+                
+            }
+
+    }
+   
+   
+
+
+  }
+
